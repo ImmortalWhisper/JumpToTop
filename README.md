@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This project has moved to **[JumpToTop in Sunbird-Plugins](https://github.com/ImmortalWhisper/Sunbird-Plugins/tree/main/plugins/JumpToTop)**. Find [current downloads and compatibility notes](https://github.com/ImmortalWhisper/Sunbird-Plugins#readme) there. This archive keeps previous releases available.
+
 # JumpToTop
 
 Jump to the first message you can read in the current channel. Click **Jump to first message** in the channel toolbar, or right-click a message and choose the same action. The menu works in layouts without a member list button, including DMs.
